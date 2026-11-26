@@ -1,0 +1,17 @@
+{
+  "appName": "PracticalWork",
+  "version": "1.0.0",
+  "author": "Mobile Development Practical Session",
+  "supportedAssetTypes": [
+    { "type": "Images", "extensions": "JPG, PNG, WebP", "purpose": "Photos, backgrounds, illustrations" },
+    { "type": "App icons", "extensions": "Icon PNGs", "purpose": "Represent the application on the device" },
+    { "type": "Fonts", "extensions": ".ttf, .otf", "purpose": "Custom typography" },
+    { "type": "Videos", "extensions": "MP4", "purpose": "Tutorials, advertisements, multimedia" },
+    { "type": "Audio", "extensions": "MP3, WAV", "purpose": "Notifications, sounds, music" },
+    { "type": "Animations", "extensions": "GIF, Lottie JSON", "purpose": "Loading effects and animations" },
+    { "type": "SVG files", "extensions": ".svg", "purpose": "Icons and scalable graphics" },
+    { "type": "JSON/data files", "extensions": ".json", "purpose": "Static configuration or application data" },
+    { "type": "Splash screen", "extensions": "Image/logo", "purpose": "Displayed while the app starts" },
+    { "type": "Localization files", "extensions": "Language files (.json)", "purpose": "Support multiple languages" }
+  ]
+}
